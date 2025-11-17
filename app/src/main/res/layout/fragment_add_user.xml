@@ -116,6 +116,7 @@
         android:background="@drawable/shape_edittext"
         android:drawablePadding="15dp"
         android:hint="23 Years"
+        android:gravity="center"
         android:inputType="number"
         android:padding="5dp"
         android:layout_marginStart="30dp"
@@ -164,6 +165,16 @@
         app:layout_constraintTop_toBottomOf="@id/etAge"
         app:layout_constraintStart_toStartOf="@id/etAge"/>
 
+    <TextView
+        android:id="@+id/tvSelectImage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Profile Image"
+        android:layout_marginStart="35dp"
+        android:layout_marginTop="15dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/etAge" />
+
     <ImageView
         android:id="@+id/ivProfile"
         android:layout_width="70dp"
@@ -172,7 +183,7 @@
         android:padding="25dp"
         android:layout_margin="10dp"
         android:background="@drawable/shape_edittext"
-        app:layout_constraintTop_toBottomOf="@id/etAge"
+        app:layout_constraintTop_toBottomOf="@id/tvSelectImage"
         app:layout_constraintStart_toEndOf="@id/ivProfilePreview"/>
 
 
